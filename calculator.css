@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+    
+    color: black;
+    text-align: center;
+}
+button{
+    cursor: pointer;
+    color: rgb(50, 45, 45);
+    background-color: white;
+    height: 50px;
+    width: 60px;
+  font-size: 27px;
+    
+    border: none;
+    border-radius: 15px;
+}
+.container{
+    
+    height: 100vh;
+    border-top: 2px solid rgb(226, 215, 215);
+ 
+}
+.msg{
+    text-align: center;
+    font-size: 30px;
+    border: none;
+    color:  rgb(50, 45, 45);;
+    font-weight: 540;
+    padding: 10px;
+
+
+}
+
+.equal{
+    border: 2px solid orange;
+    border-radius:50% ;
+    color: white;
+    background-color: orange;
+}
+.delete, .allclear,.division,.multiplication,.substraction,.addition  {
+    color: orange;
+    font-size: 25px;
+}
+.pre{
+    color: orange;
+    font-weight: bold;
+}
+@media (max-width: 484px) {
+    .container{
+         height: 100vh;
+    border-top: 2px solid rgb(210, 190, 190);
+ 
+
+    }
+    
+}
+.dot{
+    font-size: 4px;
+    color: rgb(49, 44, 44);
+}

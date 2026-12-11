@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./calculator.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <h2>Calculator</h2>
+    <br><br>
+     <input type="text" class="msg" placeholder="">
+    <div class="container">
+    
+        <br>
+    <button onclick="allclear()" class="allclear"><i class="fa-solid fa-c"></i></button>
+    <button onclick="deletevalue()" class="delete"><i class="fa-solid fa-delete-left"></i></button>
+    <button onclick="addvalue('%');" class="pre">%</button>
+    <button onclick="addvalue('/');" class="division"><i class="fa-solid fa-divide"></i></button>
+    <br><br>
+    <button onclick="addvalue('7');">7</button>
+     <button onclick="addvalue('8')">8</button>
+    <button onclick="addvalue('9');">9</button>
+    <button onclick="addvalue('*');" class="multiplication"><i class="fa-solid fa-x"></i></button>
+    <br><br>
+    <button onclick="addvalue('4');">4</button>
+    <button onclick="addvalue('5');">5</button>
+     <button onclick="addvalue('6');">6</button>
+    <button onclick="addvalue('-');" class="substraction"><i class="fa-solid fa-minus"></i></button>
+    <br><br>
+    <button onclick="addvalue('1');">1</button>
+    <button onclick="addvalue('2');">2</button>
+    <button onclick="addvalue('3');">3</button>
+     <button onclick="addvalue('+');" class="addition"><i class="fa-solid fa-plus"></i></button>
+     <br><br>
+    <button onclick="addvalue('00');">00</button>
+    <button onclick="addvalue('0');">0</button>
+    <button onclick="addvalue('.');" class="dot"><i class="fa-solid fa-circle"></i></button>
+    <button onclick = "calculator()" class="equal"><i class="fa-solid fa-equals"></i></button>
+    </div>
+
+    
+
+    <script src="./calculater.js"></script>
+</body>
+</html>
